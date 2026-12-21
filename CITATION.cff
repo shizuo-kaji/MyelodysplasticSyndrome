@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite the paper below."
+type: software
+title: "MyelodysplasticSyndrome"
+authors:
+  - family-names: Kaji
+    given-names: Shizuo
+    orcid: "https://orcid.org/0000-0002-7856-6536"
+  - family-names: Mori
+    given-names: Jinichi
+license: MIT
+repository-code: "https://github.com/shizuo-kaji/MyelodysplasticSyndrome"
+preferred-citation:
+  type: article
+  title: "Assessment of dysplasia in bone marrow smear with convolutional neural network"
+  authors:
+    - family-names: Mori
+      given-names: Jinichi
+    - family-names: Kaji
+      given-names: Shizuo
+      orcid: "https://orcid.org/0000-0002-7856-6536"
+    - family-names: Kawai
+      given-names: Hiroki
+    - family-names: Kida
+      given-names: Satoshi
+    - family-names: Tsubokura
+      given-names: Masaharu
+    - family-names: Fukatsu
+      given-names: Masahiko
+    - family-names: Harada
+      given-names: Kayo
+    - family-names: Noji
+      given-names: Hideyoshi
+    - family-names: Ikezoe
+      given-names: Takayuki
+    - family-names: Maeda
+      given-names: Tomoya
+    - family-names: Matsuda
+      given-names: Akira
+  journal: "Scientific Reports"
+  volume: 10
+  issue: 1
+  start: "14734"
+  year: 2020
+  doi: "10.1038/s41598-020-71752-x"
